@@ -60,4 +60,3 @@ Se logra reproducir sonido tras habilitarlo manualmente al inicio.
 
 Los scripts están estructurados siguiendo buenas prácticas (modularización y patrón Page Object básico).
 
-▶️ Ejecución manual
